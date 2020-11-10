@@ -836,7 +836,7 @@ mditer 10</pre>
 set savefreq [# of ionic steps]</pre>
 
 <pre>Example:
-set savefreq 20</pre>
+set savefreq * 20</pre>
 
 </td></tr>
 
@@ -901,6 +901,31 @@ set vector_potential_dynamics [option]</pre>
 set vector_potential_dynamics polarization</pre>
 
 </td></tr>
+
+
+<tr>
+<td>set cap</td>
+<td> set the complex absorbing potential
+</a>
+
+<pre>Syntax:
+set cap [shape] [axis] [start] [center] [cap parameters..] </pre>
+
+* shape: set the shape of complex absorbing potential
+  * `sin2`: $V_{cap}=-i\cdot W sin^2\left(\frac{(r-R)\cdot \pi}{2\cdot dR}\right)$, for $R<r<R+2dR$
+  * `delta`: $V_{cap}=-i\cdot W$, for $R<r<R+2dR$
+  * `linear`: $V_{cap}=-i\cdot W\frac{|r-R|}{dR}$, for $R<r<R+dR$ and $V_{cap}=-i\cdot W\frac{|r-R-2dR|}{dR}$, for $R+dR<r<R+2dR$
+* axis: set complex absorbing potential along 0, 1, or 2 axis
+* start: set the starting boundary of complex absorbing potential
+* center: set the center of complex absorbing potential
+* cap parameters: other parameters in the complex absorbing potential expression, such as $W$
+
+
+<pre>Example:
+set cap sin2 2 0.6 0.704481 20 </pre>
+
+</td></tr>
+
 
 </tbody></table>
 
