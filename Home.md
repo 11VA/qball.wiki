@@ -916,8 +916,8 @@ set cap [shape] [axis] [start] [center] [cap parameters..] </pre>
   * `delta`: $V_{cap}=-i\cdot W$, for $R<r<R+2dR$
   * `linear`: $V_{cap}=-i\cdot W\frac{|r-R|}{dR}$, for $R<r<R+dR$ and $V_{cap}=-i\cdot W\frac{|r-R-2dR|}{dR}$, for $R+dR<r<R+2dR$
 * axis: set complex absorbing potential along 0, 1, or 2 axis
-* start: set the starting boundary of complex absorbing potential
-* center: set the center of complex absorbing potential
+* start: set the starting boundary of complex absorbing potential in crystal coordinate
+* center: set the center of complex absorbing potential in crystal coordinate
 * cap parameters: other parameters in the complex absorbing potential expression, such as $W$
 
 
